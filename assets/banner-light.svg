@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="檸檬貓 Lemoncat. A walking cat puts each hind paw where its front paw just stepped. The spines on a cat's tongue are tiny hollow scoops that carry saliva deep into the fur. Cats walk on their toes. The backward-bending 'knee' on a hind leg is actually the heel.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="檸檬貓 Lemoncat. A cat's whiskers are packed with nerves and can sense tiny changes in airflow. Cats sometimes sniff with their mouth open to use a second scent organ. A 9,500-year-old grave on Cyprus held a person buried together with a cat.">
 <style>
 text{font-family:'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif}
 @media (prefers-reduced-motion:no-preference){
 .blink{transform-box:fill-box;transform-origin:center;animation:blink 6s infinite}
-.tail{transform-box:fill-box;transform-origin:0% 95%;animation:tail 2.4s ease-in-out infinite}
+.tail{transform-box:fill-box;transform-origin:0% 95%;animation:tail 5.3s ease-in-out infinite}
 .heart{animation:zzz 2.6s ease-in-out infinite}
 .breathe{transform-box:fill-box;transform-origin:50% 100%}
 .head{transform-box:fill-box;transform-origin:50% 100%}
@@ -13,13 +13,11 @@ text{font-family:'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft Jhen
 .moon{animation:glow 4s ease-in-out infinite}
 .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker .5s ease-in-out infinite alternate}
 .conf{animation:fall 4s linear infinite}
-.look{animation:lookchase 4s ease-in-out infinite alternate}
-.breathe{--b:1.012;animation:breathe 3.6s ease-in-out infinite}
+.look{animation:look 9s ease-in-out infinite}
+.breathe{--b:1.025;animation:breathe 4s ease-in-out infinite}
 
 
-.yarn{animation:roll 4s ease-in-out infinite alternate}
-.ball{animation:spin 4s ease-in-out infinite alternate}
-.head{animation:track 4s ease-in-out infinite alternate}
+
 }
 .yawn{opacity:0}
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
@@ -65,29 +63,29 @@ text{font-family:'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft Jhen
 @media (prefers-reduced-motion:no-preference){.dot{animation:pulse 2.4s ease-in-out infinite}}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 
-@keyframes tz0_0{0%,2.36%{transform:scaleX(0);animation-timing-function:steps(29)}12.63%,31.31%{transform:scaleX(1);animation-timing-function:steps(29)}35.30%,100%{transform:scaleX(0)}}
-#tz0_0{transform-box:fill-box;transform-origin:left;animation:tz0_0 25.43s infinite}
-@keyframes tz0_1{0%,12.63%{transform:scaleX(0);animation-timing-function:steps(6)}14.75%,30.48%{transform:scaleX(1);animation-timing-function:steps(6)}31.31%,100%{transform:scaleX(0)}}
-#tz0_1{transform-box:fill-box;transform-origin:left;animation:tz0_1 25.43s infinite}
-@keyframes tz1_0{0%,37.66%{transform:scaleX(0);animation-timing-function:steps(29)}47.93%,63.66%{transform:scaleX(1);animation-timing-function:steps(29)}67.65%,100%{transform:scaleX(0)}}
-#tz1_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:tz1_0 25.43s infinite}
-@keyframes tz2_0{0%,70.01%{transform:scaleX(0);animation-timing-function:steps(29)}80.28%,96.01%{transform:scaleX(1);animation-timing-function:steps(29)}100.00%,100%{transform:scaleX(0)}}
-#tz2_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:tz2_0 25.43s infinite}
-@keyframes te0_0{0%,1.37%{transform:scaleX(0);animation-timing-function:steps(57)}13.12%,24.57%{transform:scaleX(1);animation-timing-function:steps(57)}29.14%,100%{transform:scaleX(0)}}
-#te0_0{transform-box:fill-box;transform-origin:left;animation:te0_0 43.67s infinite}
-@keyframes te0_1{0%,13.12%{transform:scaleX(0);animation-timing-function:steps(8)}14.77%,23.93%{transform:scaleX(1);animation-timing-function:steps(8)}24.57%,100%{transform:scaleX(0)}}
-#te0_1{transform-box:fill-box;transform-origin:left;animation:te0_1 43.67s infinite}
-@keyframes te1_0{0%,30.51%{transform:scaleX(0);animation-timing-function:steps(56)}42.05%,60.08%{transform:scaleX(1);animation-timing-function:steps(56)}64.57%,100%{transform:scaleX(0)}}
-#te1_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te1_0 43.67s infinite}
-@keyframes te1_1{0%,42.05%{transform:scaleX(0);animation-timing-function:steps(31)}48.44%,57.60%{transform:scaleX(1);animation-timing-function:steps(31)}60.08%,100%{transform:scaleX(0)}}
-#te1_1{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te1_1 43.67s infinite}
-@keyframes te2_0{0%,65.94%{transform:scaleX(0);animation-timing-function:steps(57)}77.69%,95.43%{transform:scaleX(1);animation-timing-function:steps(57)}100.00%,100%{transform:scaleX(0)}}
-#te2_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te2_0 43.67s infinite}
-@keyframes te2_1{0%,77.69%{transform:scaleX(0);animation-timing-function:steps(30)}83.87%,93.03%{transform:scaleX(1);animation-timing-function:steps(30)}95.43%,100%{transform:scaleX(0)}}
-#te2_1{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te2_1 43.67s infinite}
+@keyframes tz0_0{0%,2.41%{transform:scaleX(0);animation-timing-function:steps(26)}11.80%,27.84%{transform:scaleX(1);animation-timing-function:steps(26)}31.49%,100%{transform:scaleX(0)}}
+#tz0_0{transform-box:fill-box;transform-origin:left;animation:tz0_0 24.93s infinite}
+@keyframes tz1_0{0%,33.90%{transform:scaleX(0);animation-timing-function:steps(29)}44.37%,62.93%{transform:scaleX(1);animation-timing-function:steps(29)}67.00%,100%{transform:scaleX(0)}}
+#tz1_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:tz1_0 24.93s infinite}
+@keyframes tz1_1{0%,44.37%{transform:scaleX(0);animation-timing-function:steps(5)}46.18%,62.23%{transform:scaleX(1);animation-timing-function:steps(5)}62.93%,100%{transform:scaleX(0)}}
+#tz1_1{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:tz1_1 24.93s infinite}
+@keyframes tz2_0{0%,69.41%{transform:scaleX(0);animation-timing-function:steps(29)}79.88%,95.93%{transform:scaleX(1);animation-timing-function:steps(29)}100.00%,100%{transform:scaleX(0)}}
+#tz2_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:tz2_0 24.93s infinite}
+@keyframes te0_0{0%,1.45%{transform:scaleX(0);animation-timing-function:steps(58)}14.09%,29.53%{transform:scaleX(1);animation-timing-function:steps(58)}34.44%,100%{transform:scaleX(0)}}
+#te0_0{transform-box:fill-box;transform-origin:left;animation:te0_0 41.30s infinite}
+@keyframes te0_1{0%,14.09%{transform:scaleX(0);animation-timing-function:steps(19)}18.23%,27.92%{transform:scaleX(1);animation-timing-function:steps(19)}29.53%,100%{transform:scaleX(0)}}
+#te0_1{transform-box:fill-box;transform-origin:left;animation:te0_1 41.30s infinite}
+@keyframes te1_0{0%,35.90%{transform:scaleX(0);animation-timing-function:steps(58)}48.54%,61.85%{transform:scaleX(1);animation-timing-function:steps(58)}66.77%,100%{transform:scaleX(0)}}
+#te1_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te1_0 41.30s infinite}
+@keyframes te1_1{0%,48.54%{transform:scaleX(0);animation-timing-function:steps(12)}51.15%,60.84%{transform:scaleX(1);animation-timing-function:steps(12)}61.85%,100%{transform:scaleX(0)}}
+#te1_1{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te1_1 41.30s infinite}
+@keyframes te2_0{0%,68.22%{transform:scaleX(0);animation-timing-function:steps(53)}79.77%,95.51%{transform:scaleX(1);animation-timing-function:steps(53)}100.00%,100%{transform:scaleX(0)}}
+#te2_0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te2_0 41.30s infinite}
+@keyframes te2_1{0%,79.77%{transform:scaleX(0);animation-timing-function:steps(20)}84.13%,93.81%{transform:scaleX(1);animation-timing-function:steps(20)}95.51%,100%{transform:scaleX(0)}}
+#te2_1{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:te2_1 41.30s infinite}
 </style>
 <g transform="translate(24 14) scale(1.02)">
-<g transform="translate(10 20) scale(1.1)"><g class="cloud"><path d="M-20 8a9 9 0 0 1 2-17 13 13 0 0 1 24-5 10 10 0 0 1 14 9 8 8 0 0 1-2 13z" fill="#EEF1F5" stroke="#9AA4B1" stroke-width="1.5" stroke-linejoin="round"/></g></g>
+<g transform="translate(10 20) scale(1.1)"><g class="cloud"><path d="M-20 8a9 9 0 0 1 2-17 13 13 0 0 1 24-5 10 10 0 0 1 14 9 8 8 0 0 1-2 13z" fill="#EEF1F5" stroke="#9AA4B1" stroke-width="1.5" stroke-linejoin="round"/></g></g><g transform="translate(186 10) scale(0.95)"><g class="cloud slow"><path d="M-20 8a9 9 0 0 1 2-17 13 13 0 0 1 24-5 10 10 0 0 1 14 9 8 8 0 0 1-2 13z" fill="#EEF1F5" stroke="#9AA4B1" stroke-width="1.5" stroke-linejoin="round"/></g></g>
 
 <g class="tail">
   <path d="M140 204c38 2 48-28 32-50" fill="none" stroke="#9A7410" stroke-width="15" stroke-linecap="round"/>
@@ -110,7 +108,7 @@ text{font-family:'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft Jhen
     <path d="M58 70q12-12 30-16" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
     <path d="M100 48q1-8 6-12" fill="none" stroke="#5a7a2a" stroke-width="2.5" stroke-linecap="round"/>
     <path d="M105 37c6-10 18-12 26-8-5 9-17 13-26 8z" fill="#6CBF4A" stroke="#9A7410" stroke-width="1.5" stroke-linejoin="round"/>
-    <g class="blink"><ellipse cx="78" cy="94" rx="13" ry="14" fill="#fffdf2"/><ellipse class="look" cx="78" cy="94" rx="4.5" ry="9.5" fill="#2B2508"/></g><g class="blink"><ellipse cx="122" cy="94" rx="13" ry="14" fill="#fffdf2"/><ellipse class="look" cx="122" cy="94" rx="4.5" ry="9.5" fill="#2B2508"/></g>
+    <path d="M65 96q13 9 26 0" fill="none" stroke="#2B2508" stroke-width="3" stroke-linecap="round"/><path d="M109 96q13 9 26 0" fill="none" stroke="#2B2508" stroke-width="3" stroke-linecap="round"/>
     <path d="M95 112h10l-5 6z" fill="#2B2508"/>
     <path d="M100 118q-5 6-10 2m10-2q5 6 10 2" fill="none" stroke="#2B2508" stroke-width="2" stroke-linecap="round" stroke-opacity=".55" class="mouth"/>
     <path d="M62 108l-40-4m40 10-40 4m116-10 40-4m-40 10 40 4" fill="none" stroke="#2B2508" stroke-width="2" stroke-linecap="round" stroke-opacity=".55"/>
@@ -122,27 +120,24 @@ text{font-family:'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft Jhen
 
 
 
-<g class="heart"><path transform="translate(34 36)" d="M0 5C-3-1-11 0-9 6c1 4 6 7 9 10 3-3 8-6 9-10 2-6-6-7-9-1z" fill="#E8588A" stroke="#a8325f" stroke-width="1.2"/></g><g class="yarn"><g class="ball">
-  <circle r="13" fill="#E8588A" stroke="#a8325f" stroke-width="1.5"/>
-  <path d="M-11-6q11 6 22 0M-12 2q12 7 24 0M-6-11q8 9 0 22" fill="none" stroke="#F4A3C0" stroke-width="1.6" stroke-linecap="round"/>
-</g></g>
+<g class="zzz" fill="#59636e" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" font-weight="700"><text x="158" y="60" font-size="22">Z</text><text x="176" y="38" font-size="16">z</text></g>
 </g>
 
 <g transform="translate(250 84)">
   <switch><g systemLanguage="zh,zh-TW,zh-HK,zh-MO,zh-CN,zh-SG,zh-Hant,zh-Hans,zh-Hant-TW,zh-Hans-CN"><text font-size="40" font-weight="800" fill="#1f2328" y="0">檸檬貓 <tspan fill="#59636e" font-weight="500" font-size="26">Lemoncat</tspan></text></g><g><text font-size="40" font-weight="800" fill="#1f2328" y="0">Lemoncat <tspan fill="#59636e" font-weight="500" font-size="26">檸檬貓</tspan></text></g></switch>
-  <g transform="translate(0 36)"><circle class="dot" cx="5" cy="-5" r="4.5" fill="#3fb950"/><switch><g systemLanguage="zh,zh-TW,zh-HK,zh-MO,zh-CN,zh-SG,zh-Hant,zh-Hans,zh-Hant-TW,zh-Hans-CN"><text x="18" font-size="14" fill="#59636e">貓咪在玩毛線球</text></g><g><text x="18" font-size="14" fill="#59636e">The cat is batting a ball of yarn</text></g></switch></g>
+  <g transform="translate(0 36)"><circle class="dot" cx="5" cy="-5" r="4.5" fill="#59636e"/><switch><g systemLanguage="zh,zh-TW,zh-HK,zh-MO,zh-CN,zh-SG,zh-Hant,zh-Hans,zh-Hant-TW,zh-Hans-CN"><text x="18" font-size="14" fill="#59636e">貓咪睡覺中，請輕聲細語</text></g><g><text x="18" font-size="14" fill="#59636e">The cat is asleep. Please keep it down</text></g></switch></g>
   <g transform="translate(0 82)">
-    <switch><g systemLanguage="zh,zh-TW,zh-HK,zh-MO,zh-CN,zh-SG,zh-Hant,zh-Hans,zh-Hant-TW,zh-Hans-CN"><text font-size="13" fill="#59636e" font-weight="700" y="-8" letter-spacing="1">今日貓咪冷知識</text><clipPath id="clip-tz0_0"><rect id="tz0_0" x="0" y="0" width="573" height="28"/></clipPath>
-<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-tz0_0)">貓走路時，後腳會踩在同一側前腳剛踩過的位置，留下的腳印幾乎</text><clipPath id="clip-tz0_1"><rect id="tz0_1" x="0" y="28" width="124" height="28"/></clipPath>
-<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-tz0_1)">排成一條線。</text><clipPath id="clip-tz1_0"><rect id="tz1_0" x="0" y="0" width="573" height="28"/></clipPath>
-<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-tz1_0)">貓舌頭上的倒刺是一根根中空的小勺子，能把口水送進毛的深處。</text><clipPath id="clip-tz2_0"><rect id="tz2_0" x="0" y="0" width="573" height="28"/></clipPath>
-<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-tz2_0)">貓用腳趾走路，後腳那個看起來往後彎的「膝蓋」，其實是腳跟。</text></g><g><text font-size="13" fill="#59636e" font-weight="700" y="-8" letter-spacing="0.6">CAT FACT OF THE DAY</text><clipPath id="clip-te0_0"><rect id="te0_0" x="0" y="0" width="564" height="28"/></clipPath>
-<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-te0_0)">A walking cat puts each hind paw where its front paw just</text><clipPath id="clip-te0_1"><rect id="te0_1" x="0" y="28" width="85" height="28"/></clipPath>
-<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-te0_1)">stepped.</text><clipPath id="clip-te1_0"><rect id="te1_0" x="0" y="0" width="554" height="28"/></clipPath>
-<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-te1_0)">The spines on a cat's tongue are tiny hollow scoops that</text><clipPath id="clip-te1_1"><rect id="te1_1" x="0" y="28" width="310" height="28"/></clipPath>
-<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-te1_1)">carry saliva deep into the fur.</text><clipPath id="clip-te2_0"><rect id="te2_0" x="0" y="0" width="564" height="28"/></clipPath>
-<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-te2_0)">Cats walk on their toes. The backward-bending 'knee' on a</text><clipPath id="clip-te2_1"><rect id="te2_1" x="0" y="28" width="300" height="28"/></clipPath>
-<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-te2_1)">hind leg is actually the heel.</text></g></switch>
+    <switch><g systemLanguage="zh,zh-TW,zh-HK,zh-MO,zh-CN,zh-SG,zh-Hant,zh-Hans,zh-Hant-TW,zh-Hans-CN"><text font-size="13" fill="#59636e" font-weight="700" y="-8" letter-spacing="1">今日貓咪冷知識</text><clipPath id="clip-tz0_0"><rect id="tz0_0" x="0" y="0" width="515" height="28"/></clipPath>
+<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-tz0_0)">貓的鬍鬚根部布滿神經，連很細微的氣流變化都感覺得到。</text><clipPath id="clip-tz1_0"><rect id="tz1_0" x="0" y="0" width="573" height="28"/></clipPath>
+<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-tz1_0)">貓有時會半張著嘴聞東西，那是在把氣味送到口腔上方一個專門的</text><clipPath id="clip-tz1_1"><rect id="tz1_1" x="0" y="28" width="104" height="28"/></clipPath>
+<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-tz1_1)">嗅覺器官。</text><clipPath id="clip-tz2_0"><rect id="tz2_0" x="0" y="0" width="515" height="28"/></clipPath>
+<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-tz2_0)">賽普勒斯有一座約 9500 年前的墓，人和一隻貓葬在一起。</text></g><g><text font-size="13" fill="#59636e" font-weight="700" y="-8" letter-spacing="0.6">CAT FACT OF THE DAY</text><clipPath id="clip-te0_0"><rect id="te0_0" x="0" y="0" width="573" height="28"/></clipPath>
+<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-te0_0)">A cat's whiskers are packed with nerves and can sense tiny</text><clipPath id="clip-te0_1"><rect id="te0_1" x="0" y="28" width="192" height="28"/></clipPath>
+<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-te0_1)">changes in airflow.</text><clipPath id="clip-te1_0"><rect id="te1_0" x="0" y="0" width="573" height="28"/></clipPath>
+<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-te1_0)">Cats sometimes sniff with their mouth open to use a second</text><clipPath id="clip-te1_1"><rect id="te1_1" x="0" y="28" width="124" height="28"/></clipPath>
+<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-te1_1)">scent organ.</text><clipPath id="clip-te2_0"><rect id="te2_0" x="0" y="0" width="525" height="28"/></clipPath>
+<text x="0" y="20" font-size="17" fill="#1f2328" clip-path="url(#clip-te2_0)">A 9,500-year-old grave on Cyprus held a person buried</text><clipPath id="clip-te2_1"><rect id="te2_1" x="0" y="28" width="202" height="28"/></clipPath>
+<text x="0" y="48" font-size="17" fill="#1f2328" clip-path="url(#clip-te2_1)">together with a cat.</text></g></switch>
   </g>
 </g>
 </svg>
